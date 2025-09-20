@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Detail Asuransi Mobil - AsuransiAkhir</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+  <header class="simple-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">AsuransiAkhirat</a>
+      <div class="nav-actions">
+        <button class="btn btn-outline" id="btnLoginHeader">Login</button>
+        <button class="btn btn-outline" id="btnSignupHeader">Sign Up</button>
+      </div>
+    </div>
+  </header>
+  <!-- Tombol kembali -->
+  <main class="container section">
+  <div class="back-btn-wrapper">
+    <a href="index.html" class="btn btn-back">← Kembali</a>
+  </div>
+  
+  <main class="container section">
+    <h2>Asuransi Mobil</h2>
+    <p class="small muted">Isi data kendaraan untuk menghitung estimasi premi (sesuai ketentuan kuis).</p>
+
+    <form id="formMobil" class="form-card">
+      <label>Merk Mobil</label><input type="text" id="merk" required>
+      <label>Jenis Mobil</label><input type="text" id="jenis" required>
+      <label>Tahun Pembuatan</label><input type="number" id="tahun" required>
+      <label>Harga Mobil (angka saja)</label><input type="number" id="harga" required>
+      <label>Nomor Plat</label><input type="text" id="plat" required>
+      <label>Nomor Mesin</label><input type="text" id="mesin" required>
+      <label>Nomor Rangka</label><input type="text" id="rangka" required>
+      <label>Nama Pemilik</label><input type="text" id="pemilik" required>
+      <label>Foto (front, back, left, right, dashboard, mesin) — minimal 6 file</label>
+      <input type="file" id="foto" accept="image/*" multiple required>
+      <p id="premiMobil" class="feedback"></p>
+      <button class="btn btn-primary">Hitung Premi & Checkout</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

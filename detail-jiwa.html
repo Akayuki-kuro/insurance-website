@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Detail Asuransi Jiwa - AsuransiAkhir</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+
+<body>
+  <header class="simple-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">AsuransiKu</a>
+      <div class="nav-actions">
+        <button class="btn btn-outline" id="btnLoginHeader">Login</button>
+        <button class="btn btn-outline" id="btnSignupHeader">Sign Up</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container section">
+  
+  <main class="container section">
+  <!-- Tombol kembali -->
+  <div class="back-btn-wrapper">
+    <a href="index.html" class="btn btn-back">← Kembali</a>
+  </div>
+  
+  <main class="container section">
+    <h2>Asuransi jiwa</h2>
+    <p class="small muted">Isi data pemohon sesuai KTP untuk estimasi premi tahunan.</p>
+    <form id="formJiwa" class="form-card">
+      <label>Nama Lengkap</label><input type="text" id="jwNama" required>
+      <label>Tanggal Lahir</label><input type="date" id="jwLahir" required>
+      <label>Besaran Pertanggungan</label>
+      <select id="jwTanggungan" required>
+        <option value="1000000000">Rp1.000.000.000</option>
+        <option value="2000000000">Rp2.000.000.000</option>
+        <option value="3500000000">Rp3.500.000.000</option>
+        <option value="5000000000">Rp5.000.000.000</option>
+        <option value="10000000000">Rp10.000.000.000</option>
+      </select>
+      <p id="premiJiwa" class="feedback"></p>
+      <button class="btn btn-primary">Hitung Premi & Checkout</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
